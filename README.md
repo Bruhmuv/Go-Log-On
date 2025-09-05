@@ -1,6 +1,6 @@
-# Project go-log-on
+# Go-Log-On
 
-One Paragraph of project description goes here
+A blog website that is based on golang, directed towards a tech theme but extends to daily life. As a beginner to Go, I want to have this project grow with me as my abilities grow.
 
 ## Getting Started
 
